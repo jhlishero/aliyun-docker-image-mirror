@@ -1,1 +1,1 @@
-postgres:19.0-alpine
+redis:8.12.2-alpine
